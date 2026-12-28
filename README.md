@@ -15,25 +15,17 @@
 
 ## 👨‍💻 About Me
 
-```javascript
-const minea = {
-    name: "Phea Minea",
-    role: ["Full Stack Developer", "IT Teacher"],
-    education: "Information Technology",
-    interests: [
-        "Web Development",
-        "Backend Engineering",
-        "Software Architecture",
-        "Database Design"
-    ],
-    currentlyLearning: [
-        "Advanced Backend Development",
-        "REST API Development",
-        "System Design"
-    ],
-    motto: "Learn. Build. Improve. Repeat."
-};
-```
+<p>
+Hi 👋, I'm <b>Phea Minea</b>, a passionate Full Stack Web Developer, IT Student, and Teacher who loves building modern, user-friendly web applications.
+</p>
+
+- 🎓 Studying Information Technology
+- 💻 Passionate about Full Stack Web Development
+- 👨‍🏫 IT & Web Development Teacher
+- 🌱 Currently exploring Advanced Backend Development
+- 🚀 Interested in Software Architecture and Database Design
+- 🎯 Focused on building real-world projects and improving my skills
+- 💡 My Motto: Learn. Build. Improve. Repeat.
 
 ---
 
