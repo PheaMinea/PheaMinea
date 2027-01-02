@@ -13,25 +13,25 @@
 
 ---
 
-## 👨‍💻 About Me
+##  About Me
 
 <p>
-Hi 👋, I'm <b>Phea Minea</b>, a passionate Full Stack Web Developer, IT Student, and Teacher who loves building modern, user-friendly web applications.
+Hi , I'm <b>Phea Minea</b>, a passionate Full Stack Web Developer, IT Student, and Teacher who loves building modern, user-friendly web applications.
 </p>
 
-- 🎓 Studying Information Technology
-- 💻 Passionate about Full Stack Web Development
-- 👨‍🏫 IT & Web Development Teacher
-- 🌱 Currently exploring Advanced Backend Development
-- 🚀 Interested in Software Architecture and Database Design
-- 🎯 Focused on building real-world projects and improving my skills
-- 💡 My Motto: Learn. Build. Improve. Repeat.
+ Studying Information Technology
+ Passionate about Full Stack Web Development
+​​ IT & Web Development Teacher
+ Currently exploring Advanced Backend Development
+ Interested in Software Architecture and Database Design
+ Focused on building real-world projects and improving my skills
+ My Motto: Learn. Build. Improve. Repeat.
 
 ---
 
 ## 💻 Tech Stack
 
-### 🎨 Frontend Development
+###  Frontend Development
 
 <p>
 <img src="https://skillicons.dev/icons?i=html,css,js,react,tailwind,bootstrap,vite" />
@@ -65,7 +65,7 @@ Hi 👋, I'm <b>Phea Minea</b>, a passionate Full Stack Web Developer, IT Studen
 
 ---
 
-## 🚀 Featured Projects
+##  Featured Projects
 
 <div align="center">
 
