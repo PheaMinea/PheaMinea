@@ -1,80 +1,80 @@
-```markdown
+
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=venom&height=230&color=0:020617,50:0F172A,100:0284C7&text=PHEA%20MINEA&fontColor=38BDF8&fontSize=65&fontAlignY=42&desc=JUNIOR%20BACKEND%20DEVELOPER&descSize=19&descAlignY=65&animation=fadeIn" width="100%"/>
+<img src="https://capsule-render.vercel.app/api?type=venom&height=220&color=0:020617,50:0F172A,100:0369A1&text=PHEA%20MINEA&fontColor=38BDF8&fontSize=60&fontAlignY=43&desc=JUNIOR%20BACKEND%20DEVELOPER&descSize=19&descAlignY=65&animation=fadeIn" width="100%"/>
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=18&pause=1200&color=38BDF8&center=true&vCenter=true&width=700&lines=Junior+Backend+Developer;Node.js+%7C+Express.js+%7C+Laravel;Python+%7C+FastAPI+%7C+ASP.NET+Core;RESTful+API+%7C+Database+Management;Building+Web+Applications" />
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=17&pause=1200&color=38BDF8&center=true&vCenter=true&width=650&lines=Junior+Backend+Developer;Node.js+%7C+Express.js+%7C+Laravel;Python+%7C+FastAPI;RESTful+API+%7C+Database+Management;Building+Practical+Web+Applications"/>
 
 <br/>
 
-<img src="https://komarev.com/ghpvc/?username=PheaMinea&label=PROFILE+VIEWS&color=0284C7&style=for-the-badge"/>
+<img src="https://komarev.com/ghpvc/?username=PheaMinea&label=PROFILE+VIEWS&color=0284C7&style=flat-square"/>
 
 </div>
 
 ---
 
-## 👨‍💻 ABOUT ME
+## 👋 About Me
 
-Hello! I'm **Phea Minea**, an Information Technology student interested in Backend Development and Web Application Engineering.
+Hi, I'm **Phea Minea**, an Information Technology student interested in Backend Development and Web Application Engineering.
 
-I enjoy building backend functionality, developing APIs, managing databases, and solving problems through programming.
+I enjoy developing backend functionality, working with databases, building APIs, and solving programming problems.
 
-- 🎓 Information Technology Undergraduate
-- ⚙️ Interested in Backend Development
-- 🔌 RESTful API Development
-- 🗄️ Database Design and Management
-- 💻 Building practical web application projects
-- 🚀 Always learning and improving my technical skills
+- 🎓 Information Technology Student
+- 💻 Interested in Backend Development
+- ⚙️ Building web applications and backend systems
+- 🔌 Learning RESTful API development
+- 🗄️ Interested in database design and management
+- 🚀 Continuously improving my programming skills
 
-**My Goal:** To grow as a Backend Developer and contribute to real-world software projects.
+**Career Goal:** To become a professional Backend Developer.
 
 ---
 
-## 🛠️ TECHNICAL SKILLS
+## 🛠️ Technical Skills
 
-### ⚙️ Backend Development
+### Backend Development
 
-<p>
+<p align="left">
 <img src="https://skillicons.dev/icons?i=nodejs,express,php,laravel,python,fastapi,cs,dotnet"/>
 </p>
 
-### 🗄️ Database Management
+### Database
 
-<p>
+<p align="left">
 <img src="https://skillicons.dev/icons?i=mysql,sqlite"/>
 </p>
 
-### 🎨 Frontend Development
+### Frontend Development
 
-<p>
+<p align="left">
 <img src="https://skillicons.dev/icons?i=html,css,js,react,tailwind,bootstrap"/>
 </p>
 
-### 🔧 Tools & Version Control
+### Development Tools
 
-<p>
+<p align="left">
 <img src="https://skillicons.dev/icons?i=git,github,docker,vscode"/>
 </p>
 
 ---
 
-## 🚀 FEATURED PROJECTS
+## 🚀 Featured Projects
 
 <div align="center">
 
 <a href="https://github.com/PheaMinea/Student-Attendance-Management-System">
-<img src="https://github-readme-stats.vercel.app/api/pin/?username=PheaMinea&repo=Student-Attendance-Management-System&theme=tokyonight&hide_border=true" width="49%"/>
+<img src="https://github-readme-stats.vercel.app/api/pin/?username=PheaMinea&repo=Student-Attendance-Management-System&theme=tokyonight&hide_border=true"/>
 </a>
 
 <a href="https://github.com/PheaMinea/Clothing-E-commerce">
-<img src="https://github-readme-stats.vercel.app/api/pin/?username=PheaMinea&repo=Clothing-E-commerce&theme=tokyonight&hide_border=true" width="49%"/>
+<img src="https://github-readme-stats.vercel.app/api/pin/?username=PheaMinea&repo=Clothing-E-commerce&theme=tokyonight&hide_border=true"/>
 </a>
 
 </div>
 
 ---
 
-## 📊 GITHUB ANALYTICS
+## 📊 GitHub Statistics
 
 <div align="center">
 
@@ -90,7 +90,7 @@ I enjoy building backend functionality, developing APIs, managing databases, and
 
 ---
 
-## 🌐 CONNECT WITH ME
+## 🌐 Connect With Me
 
 <div align="center">
 
@@ -116,7 +116,6 @@ I enjoy building backend functionality, developing APIs, managing databases, and
 
 *Turning ideas into practical solutions through code.*
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0284C7,50:0F172A,100:020617&height=130&section=footer" width="100%"/>
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0369A1,50:0F172A,100:020617&height=120&section=footer" width="100%"/>
 
 </div>
-```
